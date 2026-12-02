@@ -37,9 +37,18 @@ Holds nine Eco-Worthy 48V 100Ah 3U server-rack batteries in three columns of thr
 
 Total 32 pieces, ~23.4 m (76.6 ft).
 
-**Ordered from:** Faztek Canada (fazstore.ca), 30QE3030. Depth rails ordered at 15″ (381 mm), which is fine. Cart total $488.67 CAD with shipping and HST (23 Nov 2026).
+**Ordered:** Faztek Canada (fazstore.ca), 30QE3030, order FS-19243, receipt 1018-9501.
 
-## Hardware (to order from Amazon)
+| Item | Qty |
+|---|---|
+| 30QE3030-27: 27¾″ post, M8 × 1.25″ deep tap one end | 8 |
+| 30QE3030-57: 57 5/16″ cross-beam | 8 |
+| 30QE3030-15: 15″ depth rail (381 mm; 1 mm over design, harmless) | 16 |
+
+- Paid: CA$490.88 incl. shipping and HST, 23 Nov 2026
+- Shipped: UPS Standard, 24 Nov 2026
+
+## Hardware (ordering from Amazon)
 
 Match listings for **3030, 8 mm slot (European standard)**.
 
