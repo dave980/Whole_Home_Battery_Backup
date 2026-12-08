@@ -2,7 +2,7 @@
 
 Holds nine Eco-Worthy 48V 100Ah 3U server-rack batteries in three columns of three. Built from 30 × 30 mm aluminium extrusion (3030, 8 mm slot).
 
-**Drawings:** download [`rack-drawings.html`](rack-drawings.html) and open it in a browser. It has a 3D view of the bare frame, dimensioned front and side elevations (with a toggle to hide the batteries), the DC wiring diagram, cut list, hardware and assembly steps.
+**Drawings:** print [`rack-drawings.pdf`](rack-drawings.pdf) (9 pages, letter landscape), or download [`rack-drawings.html`](rack-drawings.html) and open it in a browser. It has a 3D view of the bare frame, dimensioned front and side elevations (with a toggle to hide the batteries), the DC wiring diagram, cut list, hardware and assembly steps.
 
 ## Overall
 
